@@ -1,0 +1,113 @@
+compact_name	label_name	var_category	cont_vars	pres_abs_vars
+case	Case/control	clinical	FALSE	FALSE
+gender	Gender	clinical	FALSE	FALSE
+n_passage	Cell passage no.	biochemical	TRUE	FALSE
+date_collection	Cell collection date	biochemical	FALSE	FALSE
+date_freezing	Cell freezing date	biochemical	FALSE	FALSE
+consanguinity	Consanguinity	clinical	FALSE	TRUE
+onset_age	Age at onset	clinical	TRUE	FALSE
+OHCblMinus	PI activity -	biochemical	TRUE	FALSE
+OHCblPlus	PI activity +	biochemical	TRUE	FALSE
+ratio	PI ratio	biochemical	TRUE	FALSE
+SimultOHCblMinus	PI activity - (rel. day control)	biochemical	TRUE	FALSE
+SimultOHCblPlus	PI activity + (rel. day control)	biochemical	TRUE	FALSE
+mut_category	mut-type	biochemical	FALSE	FALSE
+AdoCblMinus	MMUT activity -	biochemical	TRUE	FALSE
+AdoCblPlus	MMUT activity +	biochemical	TRUE	FALSE
+SimultAdoCblMinus	MMUT activity - (rel. day control)	biochemical	TRUE	FALSE
+SimultAdoCblPlus	MMUT activity + (rel. day control)	biochemical	TRUE	FALSE
+wgs_zygosity	Zygosity	multi-omic	FALSE	FALSE
+prot_mut_level	MMUT protein expression	multi-omic	TRUE	FALSE
+rnaseq_mut_level	MMUT transcript expression	multi-omic	TRUE	FALSE
+acidosis	Acidosis	clinical/biochemical	FALSE	TRUE
+metabolic_acidosis	Metabolic acidosis	clinical/biochemical	FALSE	TRUE
+metabolic_ketoacidosis	Metabolic ketoacidosis	clinical/biochemical	FALSE	TRUE
+ketosis	Ketosis	clinical/biochemical	FALSE	TRUE
+hyperammonemia	Hyperammonemia	clinical/biochemical	FALSE	TRUE
+abnormal_muscle_tone	Abnormal muscle tone	clinical	FALSE	TRUE
+musc_hypotonia	Muscular hypotonia	clinical	FALSE	TRUE
+musc_hypertonia	Muscular hypertonia	clinical	FALSE	TRUE
+fct_respiratory_abnormality	Respiratory Abnormality	clinical	FALSE	TRUE
+dyspnea	Dyspnea	clinical	FALSE	TRUE
+tachypnea	Tachypnea	clinical	FALSE	TRUE
+reduced_consciousness	Reduced consciousness	clinical	FALSE	TRUE
+lethargy	Lethargy	clinical	FALSE	TRUE
+coma	Coma	clinical	FALSE	TRUE
+seizures	Seizures	clinical	FALSE	TRUE
+general_tonic_clonic_seizure	Generalized tonic clonic seizures	clinical	FALSE	TRUE
+any_GI_problem	Gastrointestinal problem	clinical	FALSE	TRUE
+failure_to_thrive	Failure to thrive (on acute onset)	clinical	FALSE	TRUE
+any_delay	Developmental delay	clinical	FALSE	TRUE
+behavioral_abnormality	Behavioral abnormality	clinical	FALSE	TRUE
+concurrent_infection	Cnocurrent infection	clinical	FALSE	TRUE
+MMA_urine	MMA (urine)	clinical/biochemical	TRUE	FALSE
+MMA_plasma	MMA (plasma)	clinical/biochemical	TRUE	FALSE
+ammonia_umolL	Ammonia [umol/L]	clinical/biochemical	TRUE	FALSE
+pH	pH	clinical/biochemical	TRUE	FALSE
+base_excess	Base excess	clinical/biochemical	TRUE	FALSE
+pCO2	pCO2	clinical/biochemical	TRUE	FALSE
+glucose_mmolL	Glucose (plasma) [mmol/L]	clinical/biochemical	TRUE	FALSE
+urine_ketones	Ketones (urine)	clinical/biochemical	FALSE	TRUE
+dialysis	Dialysis	clinical/treatment	FALSE	TRUE
+peritoneal_dialysis	Peritoneal dialysis	clinical/treatment	FALSE	TRUE
+insulin	Insulin (treatment)	clinical/treatment	FALSE	TRUE
+diet	Diet (treatment)	clinical/treatment	FALSE	TRUE
+carnitine	Carnitine (treatment)	clinical/treatment	FALSE	TRUE
+cobalamin	Cobalamin (treatment)	clinical/treatment	FALSE	TRUE
+bicarb	Bicarbonate (treatment)	clinical/treatment	FALSE	TRUE
+glucose_IV	Glucose IV (treatment)	clinical/treatment	FALSE	TRUE
+cobalamin_responsive	Responsive to cobalamin treatment	clinical/treatment	FALSE	TRUE
+MMA_urine_after_treat	MMA (urine) after treatment	clinical/biochemical	TRUE	FALSE
+cobalamin_dose_PO	Cobalamin dose PO	clinical/treatment	TRUE	FALSE
+cobalamin_dose_IM	Cobalamin dose IM	clinical/treatment	TRUE	FALSE
+carnitine_dose	Carnitine dose	clinical/treatment	TRUE	FALSE
+antibiotic_treatment	Antibiotic treatment	clinical/treatment	FALSE	TRUE
+protein_restriction	Protein restriction	clinical/treatment	FALSE	TRUE
+natural_protein_amount	Protein (natural) amount	clinical/treatment	TRUE	FALSE
+synthetic_protein_amount	Protein (synthetic) amount	clinical/treatment	TRUE	FALSE
+total_protein_amount	Protein (total) amount	clinical/treatment	TRUE	FALSE
+meals_per_day	Meals per day	clinical/treatment	TRUE	FALSE
+calories_per_day	Calories per day	clinical/treatment	TRUE	FALSE
+tube_feeding_day	Tube feeding (day-time)	clinical/treatment	FALSE	TRUE
+tube_feeding_night	Tube feeding (night-time)	clinical/treatment	FALSE	TRUE
+tube_feeding_overall	Tube feeding (overall)	clinical/treatment	FALSE	TRUE
+weight_centile_quant	Weight centile	clinical	FALSE	TRUE
+length_centile_quant	Length centile	clinical	FALSE	TRUE
+head_circumfernce_quant	Head circumference	clinical	FALSE	TRUE
+language_delay	Speech delay	clinical	FALSE	TRUE
+IQ	IQ	clinical	TRUE	FALSE
+any_neurological_abnormalities_chronic	Neurological abnormalities (chronic)	clinical	FALSE	TRUE
+impaired_kidney_fct	Impaired kidney function	clinical/biochemical	FALSE	TRUE
+uric_acid	Uric acid (plasma)	clinical/biochemical	TRUE	FALSE
+creatinine	Creatinine (plasma)	clinical/biochemical	TRUE	FALSE
+urea	Urea	clinical/biochemical	TRUE	FALSE
+hemat_abnormality	Hematological abnormalities	clinical/biochemical	FALSE	TRUE
+anemia	Anemia	clinical/biochemical	FALSE	TRUE
+neutropenia	Neutropenia	clinical/biochemical	FALSE	TRUE
+skin_abnormalities	Skin abnormalities	clinical	FALSE	TRUE
+hearing_impairment	Hearing impairment	clinical	FALSE	TRUE
+osteoporosis	Osteoporosis	clinical	FALSE	TRUE
+failure_to_thrive_chronic	Failure to thrive (chronic)	clinical	FALSE	TRUE
+cCSS	Clinical severity score	clinical	TRUE	FALSE
+global_dev_delay_chr	Global developmental delay	clinical	FALSE	TRUE
+hypotonia_chr	Muscular hypotonia (chronic)	clinical	FALSE	TRUE
+basal_ganglia_abnormality_chr	Basal ganglia abnormalities	clinical	FALSE	TRUE
+nCSSonlyNeuro	Clinical severity score (neurological)	clinical	TRUE	FALSE
+failure_to_thrive_or_tube_feeding	Failure to thrive or tube feeding	clinical	FALSE	TRUE
+cssModif	Clinical severity score (collapsed)	clinical	TRUE	FALSE
+cardiomyopathy	Cardiomyopathy	clinical	FALSE	TRUE
+drowsiness	Drowsiness	clinical	FALSE	TRUE
+motor_delay	Motor Delay	clinical	FALSE	TRUE
+autistic_behaviour	Autistic Behaviour	clinical	FALSE	TRUE
+hemodialysis	Hemodialysis	clinical/treatment	FALSE	TRUE
+pancytopenia	Pancytopenia	clinical	FALSE	TRUE
+growth_hormone	Growth Hormone	clinical/biochemical	FALSE	TRUE
+irritability	irritability	clinical	FALSE	TRUE
+hyperventilation	hyperventilation	clinical	FALSE	TRUE
+hypothermia	hypothermia	clinical	FALSE	TRUE
+somnolence	somnolence	clinical	FALSE	TRUE
+vomiting	vomiting	clinical	FALSE	TRUE
+dehydration	dehydration	clinical	FALSE	TRUE
+feeding_problem	feeding_problem	clinical	FALSE	TRUE
+GFR	GFR	clinical/biochemical	TRUE	FALSE
+responsive_to_acute_treatment	responsive_to_acute_treatment	clinical	FALSE	TRUE
