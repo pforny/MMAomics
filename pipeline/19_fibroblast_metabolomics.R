@@ -127,7 +127,9 @@ local({
           legend.title = element_blank(), axis.text.y = element_text(color = "black"))
   save_panel(TIC_total_plt, "ED6b", "total_ion_current", width = 3, height = 2.4)
 
-  # ED6c, ED6d (refined replicate collapse): technical replicates are averaged, biological replicates are summarised by their median to one value per cell line, and values are normalised to the mean of the control cell lines.
+  # ED6c, ED6d: replicate collapse refined post-publication (Dec 2026); conclusions unchanged. Technical
+  # replicates are averaged, biological replicates are summarised by their median to one value per cell line,
+  # and values are normalised to the mean of the control cell lines.
   tca_ions_first <- c("Pyruvate", "Alanine", "2-Methylcitric acid", "Glutamine", "Glutamate", "2-oxoglutarate(2-)",
                       "(Iso)Citrate", "Succinate", "Fumarate", "Malate")
   tca_ions_second <- c("(Iso)Citrate", "2-oxoglutarate(2-)", "Aminoadipate", "Oxoadipate")
