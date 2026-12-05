@@ -228,8 +228,7 @@ ggplot(prot_DEA, aes(x = -betas, y = -log10(pval))) +
   geom_text_repel(data = prot_DEA[!is.na(label4), ], aes(label = gname), nudge_x = -0.1, nudge_y = 0.5) +
   xlab("Effect size") +
   ylab("-log10(adjusted p value)") +
-  xlim(-0.45, 0.45) +
-  ylim(0, 6) +
+  coord_cartesian(xlim = c(-0.45, 0.45), ylim = c(0, 6)) + # zoom without dropping the nudged OGDH label
   scale_color_manual(values = mypal[c(5,2,9)]) +
   theme_pubr() +
   theme(plot.title = element_text(size = 12), legend.position = "none", legend.title = element_blank())

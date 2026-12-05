@@ -378,7 +378,7 @@ mean(s_cor_vector)
 
 prot_rna_corr_s_plot <- 
 ggplot(cor_spearman, aes(x = s_cor_vector)) +
-	geom_histogram(bins = 16, alpha = 1) +
+	geom_histogram(binwidth = legacy_binwidth(cor_spearman$s_cor_vector, 16), boundary = legacy_binwidth(cor_spearman$s_cor_vector, 16) / 2, alpha = 1) +
 	geom_vline(xintercept = mean(s_cor_vector), color = "black", linetype = "dashed", alpha = 0.6) +
 	ggtitle("Transcript-protein expression:", subtitle = "Gene-wise correlation") +
 	ylab("Gene count") +
@@ -391,7 +391,7 @@ ggplot(cor_spearman, aes(x = s_cor_vector)) +
 
 prot_rna_corr_p_plot <- 
 ggplot(cor_pearson, aes(x = p_cor_vector)) +
-	geom_histogram(bins = 16, alpha = 1) +
+	geom_histogram(binwidth = legacy_binwidth(cor_pearson$p_cor_vector, 16), boundary = legacy_binwidth(cor_pearson$p_cor_vector, 16) / 2, alpha = 1) +
 	geom_vline(xintercept = mean(p_cor_vector), color = "black", linetype = "dashed", alpha = 0.6) +
 	ggtitle("Transcript-protein expression:", subtitle = "Gene-wise correlation") +
 	ylab("Gene count") +
@@ -941,7 +941,7 @@ ggplot(cor_spearman_smpls, aes(x = sample_s_cor_vector, color = type2, fill = ty
 
 samples_corr_s_type_plot2 <- 
 ggplot(cor_spearman_smpls, aes(x = sample_s_cor_vector, color = type2, fill = type2)) +
-	geom_histogram(bins = 16, alpha = 1) +
+	geom_histogram(binwidth = legacy_binwidth(cor_spearman_smpls$sample_s_cor_vector, 16), boundary = legacy_binwidth(cor_spearman_smpls$sample_s_cor_vector, 16) / 2, alpha = 1) +
 	geom_vline(xintercept = mean(cor_spearman_smpls$sample_s_cor_vector), color = "black", linetype = "dashed", alpha = 0.6) +
 	ggtitle("Transcript-protein correlation") +
 	ylab("Sample count") +
@@ -977,7 +977,7 @@ ggplot(cor_pearson_smpls, aes(x = sample_p_cor_vector, color = type, fill = type
 
 samples_corr_p_type_plot2 <- 
 ggplot(cor_pearson_smpls, aes(x = sample_p_cor_vector, color = type2, fill = type2)) +
-	geom_histogram(bins = 16, alpha = 1) +
+	geom_histogram(binwidth = legacy_binwidth(cor_pearson_smpls$sample_p_cor_vector, 16), boundary = legacy_binwidth(cor_pearson_smpls$sample_p_cor_vector, 16) / 2, alpha = 1) +
 	geom_vline(xintercept = mean(cor_pearson_smpls$sample_p_cor_vector), color = "black", linetype = "dashed", alpha = 0.6) +
 	ggtitle("Transcript-protein expression:", subtitle = "Sample-wise correlation") +
 	ylab("Sample count") +

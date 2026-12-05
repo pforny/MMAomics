@@ -70,6 +70,10 @@ save_panel <- function(plot, panel, name, width, height, ...) {
   invisible(panel_file(panel, name))
 }
 
+# Bin width for `geom_histogram(bins = n)` as computed by ggplot2 before version 4.0 (range / (n - 1), with
+# bin edges at half a bin width from zero, i.e. `boundary = width / 2`); keeps histograms as published.
+legacy_binwidth <- function(x, bins) diff(range(x, na.rm = TRUE)) / (bins - 1)
+
 # Base-graphics / grid panels (pheatmap, circlize, ComplexHeatmap): open a pdf device.
 open_panel <- function(panel, name, width, height) {
   grDevices::pdf(panel_file(panel, name), width = width, height = height)

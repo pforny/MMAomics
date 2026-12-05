@@ -135,8 +135,10 @@ local({
   tca_mets[, value := value / mean(value[type == "C"]), by = label]
   tca_mets[, type3 := factor(ifelse(type == "M", "MMUT def.", "control"), levels = c("control", "MMUT def."))]
 
-  metabolite_plot <- function(ions, nrow) {
-    ggplot(tca_mets[label %in% ions][, variable := factor(label, levels = ions)], aes(x = type3, y = value, color = type3)) +
+  ion_names <- c("2-oxoglutarate(2-)" = "2-Oxoglutarate") # display names as in the published figure
+  metabolite_plot <- function(ions, nrow, title = NULL) {
+    shown <- ifelse(ions %in% names(ion_names), ion_names[ions], ions)
+    ggplot(tca_mets[label %in% ions][, variable := factor(label, levels = ions, labels = shown)], aes(x = type3, y = value, color = type3)) +
       geom_boxplot(outlier.shape = NA) +
       geom_jitter(width = 0.2, color = "black", fill = "white", shape = 21, show.legend = FALSE) +
       facet_wrap(~variable, scales = "free_y", nrow = nrow) +
@@ -145,11 +147,11 @@ local({
       scale_color_aaas() +
       theme_test() +
       ylab("Relative ion abundance normalized to control") +
-      ggtitle("TCA metabolite levels") +
+      ggtitle(title) +
       theme(axis.title.x = element_blank(), legend.position = "bottom", legend.title = element_blank(),
             strip.background = element_blank(), axis.text.x = element_blank(), axis.text.y = element_text(color = "black"),
-            axis.ticks.x = element_blank(), plot.title = element_text(size = 12))
+            axis.ticks.x = element_blank(), plot.title = element_text(size = 12), strip.text = element_text(size = 9), strip.clip = "off")
   }
-  save_panel(metabolite_plot(tca_ions_first, 2), "ED6c", "TCA_metabolites", width = 7, height = 5)
+  save_panel(metabolite_plot(tca_ions_first, 2, "TCA metabolite levels"), "ED6c", "TCA_metabolites", width = 7, height = 5)
   save_panel(metabolite_plot(tca_ions_second, 2), "ED6d", "OGDC_OADC_metabolites", width = 2.8, height = 5)
 })

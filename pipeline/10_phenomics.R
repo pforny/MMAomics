@@ -296,8 +296,9 @@ plot_ED4d <- function() {
     geom_boxplot(alpha = 1, outlier.shape = NA, aes(color = as.factor(value))) +
     geom_jitter(width = 0.16, size = 1, alpha = 1, pch = 21, fill = "white", aes(color = as.factor(value))) +
     geom_text(data = tbl_disc_count, aes(x = value2, y = 100000, label = paste0("n=", count)), size = 3) +
-    stat_compare_means(comparisons = list(c("Present", "Absent")), method = "t.test", size = 3) +
-    scale_y_log10(limits = c(50, 200000)) +
+    # bracket above the n= labels, as in the published panel (newer ggpubr places it lower)
+    stat_compare_means(comparisons = list(c("Present", "Absent")), method = "t.test", size = 3, label.y = log10(3e5)) +
+    scale_y_log10(limits = c(50, 5e5)) +
     annotation_logticks(sides = "l", short = unit(0.5, "mm"), mid = unit(0.5, "mm"), long = unit(1, "mm")) +
     facet_wrap(~variable) +
     scale_color_jama() +
