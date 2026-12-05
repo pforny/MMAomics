@@ -14,6 +14,11 @@ dysregulation of the TCA cycle and of its replenishment (anaplerosis) by glutami
 supported by metabolomics in a hemizygous *Mmut* mouse model, by physical interactions of MMUT with
 glutamine-anaplerotic enzymes, and by stable-isotope tracing.
 
+## Citation
+
+If you use this code or the data, please cite the paper above. For the quantified transcriptomics and
+metabolomics data, please also cite the Zenodo record [10.5281/zenodo.15776109](https://doi.org/10.5281/zenodo.15776109).
+
 ## Data
 
 No data are stored in this repository. `pipeline/00_fetch_data.R` downloads every input listed in
