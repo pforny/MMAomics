@@ -281,7 +281,9 @@ ggsave(panel_file("Supp3b", "mouse_brain_DESeq2_PCA"), deseq_pca_plt, device = "
 ##############################################
 # continuation of analysis
 
-# run DESeq analysis
+# run DESeq analysis; the published GSEA (Fig3g) is based on DESeq2 of the rounded FPKM values
+# (the x1000 scaling above is used for the quality-control panels Supp3a-b)
+dds_rna <- DESeqDataSetFromMatrix(countData = round(deseq_tbl_raw), colData = meta_tbl, design = ~type)
 dds_rna <- DESeq(dds_rna)
 res <- results(dds_rna, tidy = TRUE)
 fwrite(res, file = interim_file("mouse_brain_deseq_results.csv"))
