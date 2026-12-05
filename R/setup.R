@@ -33,6 +33,10 @@ for (p in PATHS[c("data", "interim", "figures", "tables")]) dir.create(p, recurs
 
 SOURCES <- fread(file.path(REPO, "config", "sources.csv"))
 
+# Number of CPU cores the pipeline may use (OUTRIDER fit, parallel steps in run_all.R).
+# Default 2 keeps the computer usable during a run; set e.g. MMAOMICS_CORES=6 for a faster run.
+CORES <- max(1L, as.integer(Sys.getenv("MMAOMICS_CORES", "2")))
+
 # Path of a published / external input listed in config/sources.csv.
 data_file <- function(source_id) {
   f <- SOURCES$file[SOURCES$id == source_id]

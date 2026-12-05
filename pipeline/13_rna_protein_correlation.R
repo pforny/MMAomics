@@ -554,7 +554,7 @@ ggplot(cor_spearman_comp, aes(x = s_cor_vector_REST, y = s_cor_vector_MMUT, labe
 	geom_point(data=cor_spearman_comp[between(cor_spearman_comp$s_cor_vector_REST, -.32, 0) & s_cor_vector_MMUT < -.32, ], alpha = 1, shape = 16, aes(color = "c")) +
 	geom_point(data=cor_spearman_comp[between(cor_spearman_comp$s_cor_vector_MMUT, -.32, .32) & s_cor_vector_REST < -.32, ], alpha = 1, shape = 16, aes(color = "c")) +
 	geom_smooth(method = "lm", se = FALSE, color = "black", size = 0.5) +
-  	stat_cor(cor.coef.name = "rho", method = "pearson", r.accuracy = 0.01, size = 3) +
+  	stat_cor(cor.coef.name = "rho", method = "spearman", r.accuracy = 0.01, size = 3) +
 	geom_label_repel(size = 3) +
 	geom_point(data = cor_spearman_comp[!is.na(genesOI), ], inherit.aes = FALSE, aes(x = s_cor_vector_REST, y = s_cor_vector_MMUT), color = "white", fill ="black", size = 3, shape = 21) +
 	labs(y= "MMUT def. correlations", x= "Control correlations", color = "RNA-protein\ncorrelation") +

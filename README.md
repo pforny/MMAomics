@@ -14,19 +14,6 @@ dysregulation of the TCA cycle and of its replenishment (anaplerosis) by glutami
 supported by metabolomics in a hemizygous *Mmut* mouse model, by physical interactions of MMUT with
 glutamine-anaplerotic enzymes, and by stable-isotope tracing.
 
-## About this version of the code
-
-The code was reorganised after publication, for two reasons:
-
-1. **One pipeline that starts from the published files.** The analyses run as a single pipeline that
-   starts directly from the files published with the paper, so they can be reproduced directly and more efficiently.
-2. **Code at its post-revision state.** Several panels were changed during peer review; the code now
-   matches those final versions.
-
-The analyses themselves are unchanged. Scripts are organised by analysis module rather than by figure.
-Each output file is named after the published panel it produces (e.g. `Fig3c_…pdf`, `ED6c_…pdf`,
-`Supp2b_…pdf`). Newer package versions can cause small differences from the published figures.
-
 ## Data
 
 No data are stored in this repository. `pipeline/00_fetch_data.R` downloads every input listed in
@@ -73,9 +60,11 @@ Rscript run_all.R
 
 This downloads the inputs and writes figures to `output/figures/` and intermediate tables to
 `output/intermediate/`. Single steps can be run with `Rscript run_all.R 10 11`, once steps 00–02 have run.
-A full run takes about 30 minutes; most of that is fitting the OUTRIDER model. `data/` and `output/` are
-excluded from git. Their location can be changed with the environment variables `MMAOMICS_DATA` and
-`MMAOMICS_OUTPUT`.
+Steps 00–02 run in order; the analysis steps 10–19 run side by side, at low CPU priority so the computer
+stays usable. The number of CPU cores used is set with the environment variable `MMAOMICS_CORES`
+(default 2), e.g. `MMAOMICS_CORES=6 Rscript run_all.R` for a faster run. Logs of each step are written
+to `output/logs/`. `data/` and `output/` are excluded from git. Their location can be changed with the
+environment variables `MMAOMICS_DATA` and `MMAOMICS_OUTPUT`.
 
 ## Pipeline steps and panels
 
@@ -97,3 +86,15 @@ excluded from git. Their location can be changed with the environment variables 
 
 `R/setup.R` holds the shared folder layout and helper functions.
 
+## About this version of the code
+
+The code was reorganised after publication, for two reasons:
+
+1. **One pipeline that starts from the published files.** The analyses run as a single pipeline that
+   starts directly from the files published with the paper, so they can be reproduced directly and more efficiently.
+2. **Code at its post-revision state.** Several panels were changed during peer review; the code now
+   matches those final versions.
+
+The analyses themselves are unchanged. Scripts are organised by analysis module rather than by figure.
+Each output file is named after the published panel it produces (e.g. `Fig3c_…pdf`, `ED6c_…pdf`,
+`Supp2b_…pdf`). Newer package versions can cause small differences from the published figures.
